@@ -251,6 +251,7 @@
 - [carbon](https://carbon.now.sh/) - Code Image
 - [codeimg](https://codeimg.io/) - Code Image
 - [htmldom](https://htmldom.dev/)
+- [FreeDevToolbox UUID Generator](https://freedevtoolbox.com/uuid-generator/) - Free online UUID v4 generator, batch up to 100, runs in the browser.
 
 ## Code Optimization
 
