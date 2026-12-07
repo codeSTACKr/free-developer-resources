@@ -267,6 +267,7 @@
 - [Sassmeister](https://www.sassmeister.com/) - SCSS to CSS
 - [HTML to Jade/Pug](http://www.html2jade.org/)
 - [Base64 Converter](https://pr.gg/base64/)
+- [Text Tool Shed Unicode Converter](https://texttoolshed.com/unicode-converter/) - Look up code points, HTML entities, and escape sequences for characters.
 
 ## Validation & Compatibility
 
