@@ -323,6 +323,7 @@
 - [Google](https://www.google.com/)
 - Chrome Developer Tools
 - [Bootstrap 5 Cheat Sheet](https://bootstrap-cheatsheet.themeselection.com/)
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) - Read real display and viewport dimensions and device pixel ratio while testing a responsive layout.
 
 ## Chrome Extensions
 
