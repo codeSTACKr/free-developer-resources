@@ -186,6 +186,7 @@
 - [Squoosh](https://squoosh.app/)
 - [svgomg](https://jakearchibald.github.io/svgomg/)
 - [Compressor](https://compressor.io/)
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/)
 
 ### Background Remover
 
