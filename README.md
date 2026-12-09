@@ -75,6 +75,7 @@
 
 - [Adobe XD](https://www.adobe.com/products/xd.html)
 - [Figma](https://www.figma.com/)
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - 8,500+ free CC0 downloadable 3D GLB models and a free AI 3D model generator for web and game projects
 
 ### Wireframe & Mockups
 
