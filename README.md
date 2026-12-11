@@ -251,6 +251,7 @@
 - [carbon](https://carbon.now.sh/) - Code Image
 - [codeimg](https://codeimg.io/) - Code Image
 - [htmldom](https://htmldom.dev/)
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/) - Convert a CSV of test URLs into a ZIP of named static QR images.
 
 ## Code Optimization
 
